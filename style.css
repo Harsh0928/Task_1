@@ -1,0 +1,35 @@
+body{
+	font-family: Arial, sans-serif;
+	background-color: #32a2a8;
+	margin: 0;
+	padding: 0;
+	justify-content: center;
+	height: 100vh;
+}
+
+.div{
+	align-items: center;
+	font-family: GrayText;
+	font-size: 30;
+	background-color: dark grey + mint;
+}
+
+.header{
+	font-family: CaptionText;
+	font-size: 25;
+	background-color: #a6a6a7;
+}
+
+.footer{
+	font-family: direction;
+	font-size: 25;
+	background-color: #c9d5f2;
+}
+
+.h1{
+	font-size: 45;
+}
+
+.about{
+	font-size: 20;
+}
